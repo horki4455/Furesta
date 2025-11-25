@@ -73,14 +73,18 @@
     /* Hero */
     .hero {
         min-height: 100svh;
+        padding: var(--spacing-xl) 0;
     }
 
     .hero-title {
-        font-size: 2.5rem;
+        font-size: 2rem;
+        line-height: 1.4;
+        margin-bottom: var(--spacing-md);
     }
 
     .hero-subtitle {
-        font-size: 1.1rem;
+        font-size: 1rem;
+        line-height: 1.8;
     }
 
     .hero-buttons {
@@ -95,11 +99,20 @@
 
     /* Typography */
     .section-title {
-        font-size: var(--font-size-3xl);
+        font-size: 1.75rem;
+        line-height: 1.4;
     }
 
     .section-description {
-        font-size: var(--font-size-base);
+        font-size: 0.95rem;
+        line-height: 2;
+        padding: 0 var(--spacing-md);
+    }
+    
+    /* Container */
+    .container {
+        padding-left: var(--spacing-lg);
+        padding-right: var(--spacing-lg);
     }
 
     /* About */
@@ -110,16 +123,50 @@
     /* Services */
     .services-grid {
         grid-template-columns: 1fr;
+        gap: var(--spacing-lg);
+    }
+    
+    .service-card {
+        padding: var(--spacing-lg);
+    }
+    
+    .service-title {
+        font-size: 1.25rem;
+    }
+    
+    .service-description {
+        font-size: 0.9rem;
+        line-height: 1.7;
     }
 
     /* News */
     .news-grid {
         grid-template-columns: 1fr;
     }
+    
+    /* Company */
+    .company-table {
+        font-size: 0.9rem;
+    }
+    
+    .company-label {
+        min-width: 80px;
+        font-size: 0.85rem;
+    }
+    
+    .company-value {
+        font-size: 0.9rem;
+        line-height: 1.6;
+    }
 
     /* Contact */
     .form-row {
         grid-template-columns: 1fr;
+    }
+    
+    .contact-form input,
+    .contact-form textarea {
+        font-size: 1rem;
     }
 
     /* Footer */
