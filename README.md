@@ -1,11 +1,11 @@
-# Fresta Website
+# Furesta Website
 
 革新的なソリューションで、あなたのビジネスを次のレベルへ
 
 ## 📁 プロジェクト構造
 
 ```
-Fresta/
+Furesta/
 ├── index.html              # メインHTMLファイル
 ├── components/             # HTMLコンポーネント
 │   ├── header.html        # ヘッダーコンポーネント
@@ -87,7 +87,7 @@ npx serve
 npm install -g vercel
 
 # デプロイ
-cd /path/to/Fresta
+cd /path/to/Furesta
 vercel
 
 # 本番環境にデプロイ
@@ -150,13 +150,13 @@ vercel --prod
 
 ## 📄 ライセンス
 
-© 2025 Fresta. All Rights Reserved.
+© 2025 Furesta. All Rights Reserved.
 
 ## 🤝 サポート
 
 質問や問題がある場合は、以下にお問い合わせください：
 
-- Email: info@fresta.com
+- Email: info@furesta.com
 - Tel: 03-1234-5678
 
 ## 📝 更新履歴

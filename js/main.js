@@ -353,5 +353,5 @@ window.addEventListener('unhandledrejection', (e) => {
 });
 
 // コンソールメッセージ
-console.log('%cFresta Website', 'color: #2563eb; font-size: 24px; font-weight: bold;');
+console.log('%cFuresta Website', 'color: #2563eb; font-size: 24px; font-weight: bold;');
 console.log('%cBuilt with ❤️', 'color: #64748b; font-size: 14px;');
