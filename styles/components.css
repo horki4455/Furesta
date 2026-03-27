@@ -232,10 +232,12 @@
 }
 
 .about-content {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: var(--spacing-3xl);
-    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.about-text {
+    width: 100%;
 }
 
 .about-image {
@@ -269,6 +271,8 @@
     color: var(--text-secondary);
     font-size: var(--font-size-lg);
     line-height: 1.8;
+    max-width: 100%;
+    width: 100%;
 }
 
 .about-features {
