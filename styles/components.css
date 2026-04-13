@@ -231,6 +231,14 @@
     background-color: var(--bg-light);
 }
 
+.about-section-header {
+    text-align: left;
+}
+
+.about-section-header .section-description {
+    margin: 0;
+}
+
 .about-content {
     max-width: 1200px;
     margin: 0 auto;
